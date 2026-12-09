@@ -26,7 +26,7 @@ bg_img = pygame.transform.scale(pygame.image.load("assets/bg.png"), (WIDTH, HEIG
 board_img_normal = pygame.transform.scale(pygame.image.load("assets/board.png"), (BOARD_SIZE, BOARD_SIZE))
 board_img_flipped = pygame.transform.rotate(board_img_normal, 180)
 
-crown_path = os.path.join("assets", "crown.png")
+crown_path = os.path.join("pliki", "crown.png")
 crown_img = None
 if os.path.exists(crown_path):
     crown_img = pygame.transform.scale(pygame.image.load(crown_path), (int(SQ_SIZE * 0.45), int(SQ_SIZE * 0.35)))
