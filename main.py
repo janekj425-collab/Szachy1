@@ -22,8 +22,8 @@ font_banner = pygame.font.SysFont("arial", 32, bold=True)
 font_sub = pygame.font.SysFont("arial", 18, bold=True)
 
 # --- ŁADOWANIE GRAFIK ---
-bg_img = pygame.transform.scale(pygame.image.load("assets/bg.png"), (WIDTH, HEIGHT))
-board_img_normal = pygame.transform.scale(pygame.image.load("assets/board.png"), (BOARD_SIZE, BOARD_SIZE))
+bg_img = pygame.transform.scale(pygame.image.load("pliki/bg.png"), (WIDTH, HEIGHT))
+board_img_normal = pygame.transform.scale(pygame.image.load("pliki/board.png"), (BOARD_SIZE, BOARD_SIZE))
 board_img_flipped = pygame.transform.rotate(board_img_normal, 180)
 
 crown_path = os.path.join("pliki", "crown.png")
